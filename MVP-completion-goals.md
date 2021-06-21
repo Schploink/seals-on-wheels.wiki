@@ -1,4 +1,12 @@
-# MVP Completion 
+# Seals on Wheels
+
+In Seals on Wheels, users will be able to:
+
+- Start game and interact with controls
+- Interact with game prompts to gain score
+- When game is complete, can restart the game
+
+# MVP Completion Timeline
 
 ## Day 1:
 
